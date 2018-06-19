@@ -9,6 +9,6 @@ Welcome to the HTML training wiki.
 ***
 # 2. Microsoft Visual Studio Code
 Open a directory: `File -> Open Folder`<br>
-Open a terminal: `View -> Integrated erminal`. Use for example to run commands like `index.html` to show in browser.
+Open a terminal: `View -> Integrated Terminal`. Use for example to run commands like `index.html` to show in browser.
 
 
