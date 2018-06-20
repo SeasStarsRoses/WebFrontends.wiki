@@ -3,6 +3,7 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Welcome](#1-welcome)
 - [2. Debugging](#2-Debugging)
+- [3. Watch](#2-watch)
 ***
 # 1. Welcome
 Welcome to the JavaScript training wiki.
@@ -15,4 +16,9 @@ Welcome to the JavaScript training wiki.
 * Set a breakpoint by clicking on the line you wish
 * Refresh the browser, for example with `F5`.
 * Debug step by step through the program
+***
+# 3. Watch
+JavaScript watch:
+https://www.w3schools.com/graphics/canvas_clock_start.asp
+
 
