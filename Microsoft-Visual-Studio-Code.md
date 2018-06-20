@@ -8,6 +8,8 @@
 Welcome to the HTML training wiki.
 ***
 # 2. Microsoft Visual Studio Code
-Open a directory: `File -> Open Folder`<br>
-Open a terminal: `View -> Integrated Terminal`. Use for example to run commands like `index.html` to show in browser.
+* Direcory: Open a directory `File -> Open Folder`
+* Fonts: Make fonts bigger or smaller with `View -> Zoom in` or `View -> Zoom out`.
+* Format code: Right-click for example on a HTML-Page and choose `Format Document`: 
+* Terminal: Open a terminal with `View -> Integrated Terminal`. Use for example to run commands like `index.html` to show in browser.
 
