@@ -3,6 +3,7 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Welcome](#1-welcome)
 - [2. Microsoft Visual Studio Code](#2-microsoft-visual-studio-code)
+- [3. Watch](#2-watch)
 ***
 # 1. Welcome
 Welcome to the HTML training wiki.
@@ -10,5 +11,8 @@ Welcome to the HTML training wiki.
 # 2. Microsoft Visual Studio Code
 Open a directory: `File -> Open Folder`<br>
 Open a terminal: `View -> Integrated Terminal`. Use for example to run commands like `index.html` to show in browser.
-
+***
+# 3. Watch
+JavaScript watch:
+https://www.w3schools.com/graphics/canvas_clock_start.asp
 
