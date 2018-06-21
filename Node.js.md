@@ -4,8 +4,8 @@
 - [1. Download](#1-download)
 - [2. NodeJS](#2-nodejs)
 ***
-1. Download
-[Download](https://nodejs.org/en/) link
+# 1. Download
+Download Node.js [here](https://nodejs.org/en/).
 ***
-2. NodeJS
+# 2. NodeJS
 Update to a newer version: `npm i -g npm`.
